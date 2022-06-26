@@ -1,1 +1,1 @@
-[Requirements](https://cybnity.notion.site/Writing-Requirements-34e723ed9ffc4367b67b96e086448bbd)
+[CYBNITY Universe](https://cybnity.notion.site/)
